@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-11)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`867b531`](https://github.com/stdlib-js/stdlib/commit/867b531b43758f12be204596f43f241eea771764) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/quantile` [(#17320)](https://github.com/stdlib-js/stdlib/pull/17320) _(by Razeen Shaheed)_
 -   [`46654b3`](https://github.com/stdlib-js/stdlib/commit/46654b3ee14a2ded19aef7ac6b8842d0b94fd601) - **test:** migrate `stats/base/dists/bernoulli/quantile` to ULP-based assertions [(#16034)](https://github.com/stdlib-js/stdlib/pull/16034) _(by Athan Reines)_
 
 </details>
@@ -24,9 +25,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Razeen Shaheed
 
 </section>
 
